@@ -30,11 +30,10 @@ class UserController extends ChangeNotifier {
 
   Future<void> addUser(String name, int age, [File? imageFile]) async {
     String? base64Image;
-
     if (imageFile != null) {
-      base64Image = base64Encode(await imageFile.readAsBytes());
+      final bytes = await imageFile.readAsBytes();
+      base64Image = base64Encode(bytes);
     }
-
     final user = UserModel(name: name, age: age, image: base64Image);
     await _repository.addUser(user);
     await fetchUsers();

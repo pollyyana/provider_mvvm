@@ -13,12 +13,17 @@ class UserModel {
   });
 
   Map<String, dynamic> toMap() {
-    return {
-      'id': id,
+    final map = {
       'name': name,
       'age': age,
       'image': image,
     };
+
+    if (id != null) {
+      map['id'] = id;
+    }
+
+    return map;
   }
 
   factory UserModel.fromMap(Map<String, dynamic> map) {
