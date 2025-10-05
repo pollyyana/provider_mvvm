@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 0,
+      "name": "Pollyana",
+      "age": 28,
+      "image": null
+    },
+    {
+      "id": 1,
+      "name": "De Medeiros",
+      "age": 29,
+      "image": null
+    }
+  ]
+}
